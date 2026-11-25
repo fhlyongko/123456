@@ -16,6 +16,7 @@
     navToggle.addEventListener("click", () => {
       const open = nav.classList.toggle("is-open");
       navToggle.setAttribute("aria-expanded", String(open));
+      navToggle.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
       navToggle.textContent = open ? "×" : "☰";
     });
   }
@@ -85,14 +86,14 @@
     const search = query.trim().toLocaleLowerCase("ko-KR");
     const weeks = data.weeks.filter((week) => {
       const matchesType = filter === "all" || week.type === filter;
-      const text = [week.title, week.titleKo, week.question, week.summary, week.outputs].join(" ").toLocaleLowerCase("ko-KR");
+      const text = [week.title, week.titleKo, week.question, week.summary, week.outputs, ...week.resources.map(([label]) => label)].join(" ").toLocaleLowerCase("ko-KR");
       return matchesType && (!search || text.includes(search));
     });
 
     list.innerHTML = weeks.map((week) => {
       const resources = week.resources.length
         ? `<div class="resource-links">${week.resources.map(([label, url]) => `<a class="resource-link" href="${escapeHtml(url)}" target="_blank" rel="noopener">${escapeHtml(label)} ↗</a>`).join("")}</div>`
-        : `<p class="resource-empty">이 주차의 전용 자료는 Drive에서 확인되지 않았습니다. 교수자 안내에 따라 수업 중 제공합니다.</p>`;
+        : `<p class="resource-empty">이번 주 활동은 위 안내와 수업 공지를 확인하세요.</p>`;
       return `<article class="week-card" id="week-${week.week}" data-type="${week.type}">
         <div class="week-index"><span class="week-number">${String(week.week).padStart(2, "0")}</span><span class="type-chip ${week.type}">${escapeHtml(typeLabel[week.type])}</span></div>
         <div class="week-main"><h2>${escapeHtml(week.titleKo)}</h2><p class="week-en">${escapeHtml(week.title)}</p><p class="essential-question">${escapeHtml(week.question)}</p><p class="week-summary">${escapeHtml(week.summary)}</p><p class="week-output"><b>학습 산출물</b> · ${escapeHtml(week.outputs)}</p></div>

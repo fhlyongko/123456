@@ -96,7 +96,7 @@ window.COURSE_DATA = {
       resources: [
         ["영문 슬라이드", "https://docs.google.com/presentation/d/14goBqfHXYfHyC6shDFyp-3j7CLJFqF49tOcyABHFUQU/edit?usp=drivesdk"],
         ["한글 슬라이드", "https://docs.google.com/presentation/d/1CK7aI7EqQrNXf6XD60UyhzozZi2NIqhoMRx1c476fyo/edit?usp=drivesdk"],
-        ["한영 활동지", "https://docs.google.com/document/d/1-l85JBT5fF0JFPZc7oi3wLeWvwiORIFP/edit?usp=drivesdk"],
+        ["한영 활동지", "https://drive.google.com/file/d/1-l85JBT5fF0JFPZc7oi3wLeWvwiORIFP/view"],
         ["교재 PDF", "https://drive.google.com/file/d/1HNq4hBzDyXgKz2bdkk2r6GEOAYbP2mm-/view"]
       ]
     },
@@ -109,19 +109,19 @@ window.COURSE_DATA = {
       resources: []
     },
     {
-      week: 8, type: "project", title: "Midterm Presentations and Feedback",
-      titleKo: "중간 팀 프로젝트 발표와 피드백",
-      question: "Does our evidence and design communicate the message responsibly?",
-      summary: "팀 디지털 콘텐츠를 발표하고 내용·전달·시각설계·협업·AI 활용 과정을 피드백합니다.",
-      outputs: "팀 발표 · 동료 피드백 · 수정 기록",
+      week: 8, type: "project", title: "Online Learning and Presentation Preparation",
+      titleKo: "온라인 학습 및 팀 발표 준비",
+      question: "How can we use evidence to support our message?",
+      summary: "온라인 학습을 진행하고 9주차 팀 발표를 준비합니다.",
+      outputs: "온라인 학습 활동 · 팀 발표 준비 자료",
       resources: []
     },
     {
-      week: 9, type: "ted", title: "Body Signs",
-      titleKo: "비언어적 의사소통과 연구 근거",
-      question: "How should we communicate an appealing claim when evidence changes?",
-      summary: "파워 포즈 주장과 후속 재현 근거를 비교하고 비언어적 발표 행동을 관찰 가능한 기준으로 피드백합니다.",
-      outputs: "주장-재현 점검표 · 발표자세 피드백",
+      week: 9, type: "project", title: "Team Presentations and Feedback",
+      titleKo: "중간 팀 프로젝트 발표와 피드백",
+      question: "How well does our presentation communicate our message to the audience?",
+      summary: "팀별로 프로젝트를 발표하고 동료의 질문에 답합니다. 아래 Body Signs 자료는 발표 자세와 전달 방식을 돌아볼 때 참고하세요.",
+      outputs: "팀 발표 · 동료 피드백 · 수정 기록",
       resources: [
         ["영문 슬라이드", "https://docs.google.com/presentation/d/1Om3dfS_hgqOEZOcFgWi2dhXhEiyDc5Vin2bfvLaewEM/edit?usp=drivesdk"],
         ["한글 슬라이드", "https://docs.google.com/presentation/d/18yS54igsARnfLGwLx8dzNl0qW75N262sHHbRSkY9_C0/edit?usp=drivesdk"],
@@ -185,7 +185,7 @@ window.COURSE_DATA = {
       week: 14, type: "project", title: "Final Portfolio Preparation",
       titleKo: "기말 개인 포트폴리오 준비",
       question: "What evidence best demonstrates my communication and AI literacy growth?",
-      summary: "TED 분석, 영어 산출물, 디지털 콘텐츠, AI 활용 과정과 성찰을 하나의 증거 체계로 연결합니다.",
+      summary: "글로벌 역량 활동 5개와 AI 활용 영어 학습 활동 5개를 선정하고 각 활동에서 배운 점을 정리합니다.",
       outputs: "포트폴리오 목차 · 증거지도 · 수정계획",
       resources: []
     },
@@ -201,7 +201,7 @@ window.COURSE_DATA = {
       week: 16, type: "project", title: "Portfolio Submission and Reflection",
       titleKo: "포트폴리오 제출과 성찰",
       question: "How has my way of communicating and using AI changed?",
-      summary: "최종 개인 포트폴리오를 제출하고 영어 의사소통, AI 활용, 디지털 제작과 자기주도성의 성장을 성찰합니다.",
+      summary: "두 주제에서 각각 5개씩 선택한 활동 자료를 ZIP 파일 하나로 묶어 개인별로 제출합니다.",
       outputs: "최종 포트폴리오 · AI 기록 · 자기성찰",
       resources: []
     }
